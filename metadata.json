@@ -1,0 +1,6 @@
+{
+  "name": "MediKiosk - AI Clinical History & Smart Intake Platform",
+  "description": "AI-powered digital clinical intake and medical document digitization kiosk for Indian & AYUSH OPDs with ABHA integration and physician-ready summaries.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

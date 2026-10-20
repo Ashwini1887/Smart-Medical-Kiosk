@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+google-genai
+python-multipart
+PyMuPDF
+rapidocr-onnxruntime
+opencv-python-headless
+numpy

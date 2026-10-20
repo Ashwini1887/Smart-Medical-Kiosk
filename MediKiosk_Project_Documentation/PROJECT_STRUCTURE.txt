@@ -1,0 +1,53 @@
+MediKiosk/
+│
+├── .env.example                               # Clean environment variables template
+├── index.html                                 # HTML5 Single Page Application entrypoint
+├── package.json                               # Node.js project manifest & dependencies
+├── package-lock.json                          # Lockfile for reproducible npm installs
+├── tsconfig.json                              # TypeScript configuration
+├── vite.config.ts                             # Vite configuration with /api backend proxy
+├── server.ts                                  # Optional standalone Express SSR server
+│
+├── backend/                                   # FastAPI Python Backend Service
+│   ├── database.py                            # SQLite database schema, connections & migrations
+│   ├── main.py                                # FastAPI app, REST routes, Gemini AI & RapidOCR
+│   ├── medikiosk.db                           # Embedded SQLite database
+│   ├── requirement.txt                        # Python backend dependencies
+│   └── uploads/                               # Local storage for physical document scans
+│       └── .gitkeep
+│
+├── src/                                       # React 19 Frontend Source Code
+│   ├── App.tsx                                # Main App controller, state & view router
+│   ├── main.tsx                               # React DOM client entrypoint
+│   ├── index.css                              # Global CSS & TailwindCSS 4 imports
+│   ├── types.ts                               # TypeScript types, interfaces & data contracts
+│   │
+│   ├── components/                            # Modular React UI Components
+│   │   ├── AbdmFhirExplorer.tsx               # ABDM & HL7 FHIR R4 Bundle visualizer
+│   │   ├── ConversationalIntakeEngine.tsx     # Voice & touch AI clinical intake interview
+│   │   ├── DoctorConsultationStation.tsx      # Attending physician cockpit & verified notes
+│   │   ├── DocumentDigitizerEngine.tsx        # Document scanner, OCR preview & entity list
+│   │   ├── Header.tsx                         # Navigation bar, language & OPD switcher
+│   │   ├── KioskStepIndicator.tsx             # 9-Step horizontal progress indicator
+│   │   ├── PatientIdentification.tsx          # Step 1-4 Demographic & ABHA registration
+│   │   ├── PatientReviewAndSubmit.tsx         # Review, confirm & OPD token generation
+│   │   └── TriageLiveMonitor.tsx              # Hospital OPD P1/P2/P3 emergency queue board
+│   │
+│   ├── data/                                  # Mock & Preset Demonstration Data
+│   │   └── mockData.ts                        # Preset demo patients & medical documents
+│   │
+│   └── utils/                                 # Shared Utilities & Helpers
+│       ├── speech.ts                          # Web Speech API TTS, STT & audio chime
+│       └── translations.ts                    # Multilingual dictionaries for 9 languages
+│
+└── MediKiosk_Project_Documentation/           # Comprehensive Documentation Suite
+    ├── README.md                              # Complete project overview & user guide
+    ├── TECHNICAL_DOCUMENTATION.md             # In-depth technical architecture document
+    ├── TECHNOLOGY_STACK.md                    # Component-to-technology mapping table
+    ├── API_DOCUMENTATION.md                   # 19 REST API endpoints catalog
+    ├── DATABASE_DOCUMENTATION.md              # SQLite schema, ERD & data dictionary
+    ├── AI_OCR_DOCUMENTATION.md                # Gemini AI & RapidOCR pipeline deep-dive
+    ├── VIVA_QUESTIONS.md                      # 45 Viva & interview questions with answers
+    ├── PROJECT_STRUCTURE.txt                  # Full repository layout tree
+    ├── SETUP_GUIDE.md                         # Step-by-step laptop execution guide
+    └── IMPLEMENTATION_STATUS.md               # Feature implementation status matrix
